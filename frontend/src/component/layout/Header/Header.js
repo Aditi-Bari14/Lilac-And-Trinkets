@@ -1,17 +1,21 @@
 import React from 'react';
-import { Link } from 'react-router-dom'; // Import Link from react-router-dom
-import { useSelector } from 'react-redux';
+import { Link } from 'react-router-dom';
+import { useSelector, useDispatch } from 'react-redux'; // Added useDispatch
+import {logout} from '../../../actions/userAction' // Import logout action
+// import { toast } from 'react-toastify'; // Replacing useAlert with react-toastify
+import { useNavigate } from 'react-router-dom'; 
 
 const Header = () => {
   const { user, isAuthenticated } = useSelector((state) => state.user);
   const dispatch = useDispatch();
-  const alert = useAlert();
+  // const alert = useAlert();
   const navigate = useNavigate(); // To navigate to the login page after logout
 
   // Logout handler
   const handleLogout = () => {
     dispatch(logout());
-    alert.success("Logged out successfully!");
+    // alert.success("Logged out successfully!");
+    alert('logged out successfully!');
     navigate("/login"); // Redirect to the login page
   };
 
@@ -83,3 +87,32 @@ const Header = () => {
 };
 
 export default Header;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
