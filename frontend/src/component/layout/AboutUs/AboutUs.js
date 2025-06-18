@@ -7,17 +7,6 @@ const AboutUs = () => {
             <div className="center1">
                 <div className="container2">
                     <div style={{ padding: '5vmax' }}>
-                        <div>
-                            {/* <img
-                                src="L&Tlogo_4.jpg"
-                                alt="logo"
-                                style={{
-                                    height: '163px',
-                                    width: '176px',
-                                    marginLeft: '165px',
-                                    borderRadius: '50%'
-                                }} */}
-                        </div>
                         <h1 style={{ marginLeft: '6.5vmax', fontWeight: '600', textDecoration: 'underline', fontSize: '50px', paddingBottom:'1.5vmax'}}>
                             About Us
                         </h1>
@@ -35,27 +24,15 @@ const AboutUs = () => {
                             that not only showcases your products but also tells the story behind each piece.
                         </p>
                     </div>
-                    <div>
+                    {/* <div>
                         <img
                             src="https://img.freepik.com/premium-photo/delicious-aesthetic-cupcake-abstract-seasonal-holiday-generative-ai_863013-1408.jpg"
                             alt=""
                             className="image1"
                         />
-                    </div>
+                    </div> */}
                 </div>
             </div>
-
-            {/* <div className="Images">
-                <div className="im_pr">
-                    <img
-                        className="im_pr"
-                        src="https://media.gettyimages.com/id/1169365178/photo/cute-young-woman-in-white-t-shirt.jpg?s=612x612&w=gi&k=20&c=L98OcncEk8VZd8Tbt2JHfaUC9M62qQmk6wFbstyiMD4="
-                        alt="Aditi Bari"
-                    />
-                    <div style={{ paddingLeft: '50px' }}>Aditi Bari</div>
-                </div> */}
-                {/* Other team members */}
-            {/* </div> */}
         </>
     );
 };

@@ -34,8 +34,8 @@ const Cart = () => {
   };
 
   const checkoutHandler = () => {
-    // navigate("/login?redirect=shipping"); // Use navigate instead of history.push
-    navigate("/orders"); 
+    navigate("/login?redirect=shipping"); // Use navigate instead of history.push
+  //  navigate("/orders");
 
   };
 
