@@ -80,3 +80,34 @@ exports.findOneproduct=async(req,res,next)=>{
         prod3}
     )
 }
+
+// Controller function to handle category filtering
+exports.getProductsByCategory = async (req, res) => {
+    const { category, price, ratings, page = 1, limit = 10 } = req.query;
+  
+    let query = {};
+  
+    if (category) {
+      query.category = category; // Filter products by category
+    }
+    if (ratings) {
+      query.ratings = { $gte: ratings }; // Filter products by ratings
+    }
+    if (price) {
+      query.price = { $gte: price[0], $lte: price[1] }; // Filter products by price range
+    }
+  
+    const products = await Product.find(query)
+      .skip((page - 1) * limit)
+      .limit(limit);
+  
+    const productsCount = await Product.countDocuments(query);
+  
+    res.json({
+      products,
+      productsCount,
+    });
+  };
+  
+
+  
